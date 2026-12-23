@@ -1,0 +1,767 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>vomic漫画官网首页_vomic漫画在线阅读_漫画平台排行推荐</title>
+<meta name="description" content="vomic漫画官网首页，汇集热门漫画在线阅读、连载更新、作品排行榜与会员订阅服务，为你提供正版清晰的漫画阅读体验与社区交流空间。">
+<meta name="keywords" content="vomic漫画,漫画在线阅读,漫画平台,漫画官网首页">
+<link rel="canonical" href="https://www.vomic-comic.example/">
+<meta property="og:title" content="vomic漫画官网首页_vomic漫画在线阅读_漫画平台排行推荐">
+<meta property="og:description" content="vomic漫画官网首页，汇集热门漫画在线阅读、连载更新、作品排行榜与会员订阅服务。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"vomic漫画",
+  "alternateName":"vomic漫画官网",
+  "url":"https://www.vomic-comic.example/",
+  "logo":"https://www.vomic-comic.example/logo.png",
+  "description":"vomic漫画是专注正版漫画在线阅读与社区交流的平台，提供连载更新、作品榜单、会员订阅等服务。",
+  "sameAs":["https://weibo.example/vomic","https://www.bilibili.example/vomic"]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"vomic漫画官网首页",
+  "url":"https://www.vomic-comic.example/",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.vomic-comic.example/search?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#1f4fd8;
+  --brand-2:#3a6df0;
+  --brand-deep:#12328f;
+  --accent:#f2a03d;
+  --ink:#141a2a;
+  --ink-2:#3c4459;
+  --muted:#6a7488;
+  --line:#dfe4ef;
+  --bg:#f5f7fc;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 8px 28px rgba(24,36,72,.09);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-deep);text-decoration:none}
+a:hover{color:var(--brand)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;gap:1rem;padding:.75rem 0}
+.logo{
+  font-size:1.35rem;font-weight:800;letter-spacing:.5px;
+  color:var(--brand-deep);display:flex;align-items:center;gap:.5rem;
+}
+.logo span.dot{width:.7rem;height:.7rem;border-radius:50%;background:var(--accent);display:inline-block}
+nav.main{flex:1}
+nav.main ul{list-style:none;display:flex;gap:.3rem;margin:0;padding:0;flex-wrap:wrap}
+nav.main a{
+  padding:.45rem .8rem;border-radius:10px;font-size:.95rem;color:var(--ink-2);font-weight:600;
+}
+nav.main a:hover{background:#e8eefe;color:var(--brand-deep)}
+nav.main a.active{background:var(--brand);color:#fff}
+.nav-tools{display:flex;align-items:center;gap:.6rem}
+.search-box{display:flex;align-items:center;background:#eef2fb;border-radius:12px;padding:.35rem .6rem;border:1px solid transparent}
+.search-box:focus-within{border-color:var(--brand-2);background:#fff}
+.search-box input{border:0;background:transparent;outline:none;width:8.5rem;font-size:.9rem;color:var(--ink)}
+.search-box button{border:0;background:var(--brand);color:#fff;border-radius:9px;padding:.3rem .7rem;font-size:.85rem;cursor:pointer;font-weight:600}
+.search-box button:hover{background:var(--brand-deep)}
+.menu-btn{
+  display:none;border:1px solid var(--line);background:#fff;border-radius:10px;
+  width:2.6rem;height:2.6rem;cursor:pointer;font-size:1.2rem;color:var(--brand-deep);
+}
+@media (max-width:900px){
+  .menu-btn{display:block}
+  nav.main{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);box-shadow:var(--shadow);
+    padding:.6rem 4vw 1rem;
+  }
+  nav.main.open{display:block}
+  nav.main ul{flex-direction:column;gap:.2rem}
+  nav.main a{display:block;padding:.7rem .8rem}
+  .search-box input{width:6rem}
+}
+@media (max-width:560px){
+  .search-box input{width:4.5rem}
+  .logo{font-size:1.1rem}
+}
+
+/* hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:
+    radial-gradient(1200px 500px at 80% -10%,#4d7bff 0%,transparent 60%),
+    linear-gradient(135deg,#12328f 0%,#1f4fd8 55%,#3a6df0 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:url("https://picsum.photos/seed/vomic-hero/1400/800") center/cover no-repeat;
+  opacity:.16;mix-blend-mode:overlay;
+}
+.hero-inner{position:relative;z-index:2;display:grid;grid-template-columns:1.15fr .85fr;gap:2.5rem;padding:4.5rem 0 4rem;align-items:center}
+.hero h1{font-size:clamp(1.7rem,3.2vw,2.7rem);line-height:1.35;margin:0 0 1rem}
+.hero h1 em{font-style:normal;color:#ffd28a}
+.hero p.lead{font-size:1.02rem;color:#e6ecff;margin:0 0 1.6rem;max-width:34em}
+.btn-row{display:flex;gap:.8rem;flex-wrap:wrap}
+.btn{
+  display:inline-block;padding:.75rem 1.5rem;border-radius:12px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s ease, box-shadow .18s ease;
+}
+.btn-primary{background:var(--accent);color:#231400}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 10px 22px rgba(242,160,61,.35);color:#231400}
+.btn-ghost{background:rgba(255,255,255,.14);color:#fff;border-color:rgba(255,255,255,.5)}
+.btn-ghost:hover{background:rgba(255,255,255,.25);color:#fff}
+.hero-stats{display:flex;gap:2rem;margin-top:2.2rem;flex-wrap:wrap}
+.hero-stats b{display:block;font-size:1.5rem;color:#ffd28a}
+.hero-stats span{font-size:.85rem;color:#d6e0ff}
+.hero-card{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25);
+  border-radius:var(--radius);padding:1rem;backdrop-filter:blur(6px);
+}
+.hero-card img{border-radius:12px;aspect-ratio:16/10;object-fit:cover;width:100%}
+.hero-card-txt{padding:.8rem .3rem .2rem;font-size:.9rem;color:#e8eeff}
+@media (max-width:860px){
+  .hero-inner{grid-template-columns:1fr;padding:3rem 0 2.6rem}
+}
+
+/* sections */
+section{padding:3.6rem 0}
+section.alt{background:#fff}
+.sec-head{margin-bottom:1.8rem}
+.sec-head h2{font-size:clamp(1.35rem,2.4vw,1.9rem);margin:0 0 .4rem;color:var(--ink)}
+.sec-head p{color:var(--muted);margin:0;max-width:52em;font-size:.98rem}
+.kicker{display:inline-block;font-size:.8rem;font-weight:800;letter-spacing:1.5px;color:var(--brand);text-transform:uppercase;margin-bottom:.35rem}
+
+/* filters */
+.filters{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.4rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:.4rem 1rem;font-size:.88rem;cursor:pointer;font-weight:600;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand-deep)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+#searchHint{color:var(--brand-deep);font-size:.9rem;margin:.2rem 0 1rem;display:none}
+
+/* grid cards */
+.grid{display:grid;gap:1.3rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-4{grid-template-columns:repeat(4,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);transition:transform .2s ease, box-shadow .2s ease;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-6px);box-shadow:0 16px 34px rgba(24,36,72,.14)}
+.card .thumb{position:relative;overflow:hidden}
+.card .thumb img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .35s ease}
+.card:hover .thumb img{transform:scale(1.05)}
+.badge{
+  position:absolute;left:.7rem;top:.7rem;background:rgba(18,50,143,.88);color:#fff;
+  font-size:.75rem;padding:.2rem .6rem;border-radius:8px;font-weight:700;
+}
+.card-body{padding:1rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body h3{margin:0;font-size:1.05rem;color:var(--ink)}
+.card-body p{margin:0;color:var(--muted);font-size:.9rem;flex:1}
+.meta{display:flex;align-items:center;gap:.8rem;font-size:.82rem;color:var(--muted);flex-wrap:wrap}
+.like-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.3rem .75rem;
+  font-size:.83rem;cursor:pointer;color:var(--ink-2);font-weight:600;display:inline-flex;gap:.35rem;align-items:center;
+}
+.like-btn:hover{border-color:var(--brand-2);color:var(--brand-deep)}
+.like-btn.liked{background:#ffe9d2;border-color:var(--accent);color:#8a4b06}
+.fav-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.3rem .75rem;
+  font-size:.83rem;cursor:pointer;color:var(--ink-2);font-weight:600;
+}
+.fav-btn.saved{background:#e6f0ff;border-color:var(--brand-2);color:var(--brand-deep)}
+@media (max-width:980px){.grid-4{grid-template-columns:repeat(2,1fr)}.grid-3{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:600px){.grid-4,.grid-3{grid-template-columns:1fr}}
+
+/* rank list */
+.rank-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem}
+.rank-item{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:.9rem 1.1rem;
+  display:flex;gap:1rem;align-items:center;transition:border-color .2s ease, box-shadow .2s ease;
+}
+.rank-item:hover{border-color:var(--brand-2);box-shadow:var(--shadow)}
+.rank-no{
+  font-size:1.3rem;font-weight:900;color:var(--brand);min-width:2rem;text-align:center;
+}
+.rank-item:nth-child(1) .rank-no{color:#e08b17}
+.rank-item p{margin:.15rem 0 0;font-size:.86rem;color:var(--muted)}
+.rank-item h3{margin:0;font-size:1rem}
+@media (max-width:760px){.rank-grid{grid-template-columns:1fr}}
+
+/* two column feature */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.4rem;align-items:center}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow);width:100%;aspect-ratio:4/3;object-fit:cover}
+.split h2{font-size:clamp(1.3rem,2.2vw,1.75rem);margin:.2rem 0 .8rem}
+.split p{color:var(--ink-2);margin:0 0 .9rem;font-size:.97rem}
+@media (max-width:860px){.split{grid-template-columns:1fr;gap:1.4rem}}
+
+/* feature list */
+.feature-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem}
+.feature{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:1.3rem 1.2rem;
+  transition:transform .2s ease, border-color .2s ease;
+}
+.feature:hover{transform:translateY(-4px);border-color:var(--brand-2)}
+.feature .ico{font-size:1.5rem}
+.feature h3{font-size:1rem;margin:.6rem 0 .4rem}
+.feature p{margin:0;font-size:.88rem;color:var(--muted)}
+@media (max-width:900px){.feature-grid{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:520px){.feature-grid{grid-template-columns:1fr}}
+
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:.8rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:#fff;border:0;padding:1rem 1.2rem;font-size:.98rem;font-weight:700;
+  cursor:pointer;display:flex;justify-content:space-between;gap:1rem;color:var(--ink);
+}
+.faq-q:hover{color:var(--brand-deep)}
+.faq-q .arrow{transition:transform .2s ease;color:var(--brand)}
+.faq-item.open .faq-q .arrow{transform:rotate(180deg)}
+.faq-a{display:none;padding:0 1.2rem 1.1rem;color:var(--ink-2);font-size:.93rem}
+.faq-item.open .faq-a{display:block}
+
+/* community */
+.community{background:linear-gradient(135deg,#12328f,#1f4fd8);color:#fff;border-radius:var(--radius);padding:2.4rem;display:grid;grid-template-columns:1.2fr .8fr;gap:2rem;align-items:center}
+.community h2{margin:.2rem 0 .7rem;font-size:clamp(1.3rem,2.2vw,1.8rem)}
+.community p{color:#dfe7ff;margin:0 0 1.2rem;font-size:.96rem}
+.community .stat-row{display:flex;gap:1.6rem;flex-wrap:wrap}
+.community .stat-row b{display:block;font-size:1.35rem;color:#ffd28a}
+.community .stat-row span{font-size:.82rem;color:#cfdaff}
+@media (max-width:820px){.community{grid-template-columns:1fr;padding:1.7rem}}
+
+/* toast + backtop */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.7rem 1.3rem;border-radius:12px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:opacity .25s ease, transform .25s ease;z-index:200;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.backtop{
+  position:fixed;right:1.4rem;bottom:1.6rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;box-shadow:var(--shadow);
+  opacity:0;pointer-events:none;transition:opacity .25s ease, background .2s ease;z-index:150;
+}
+.backtop.show{opacity:1;pointer-events:auto}
+.backtop:hover{background:var(--brand-deep)}
+
+/* footer */
+footer.site{background:#0f1730;color:#c8d2ea;padding:3rem 0 1.4rem;margin-top:2rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem}
+footer.site h4{color:#fff;font-size:.95rem;margin:0 0 .8rem}
+footer.site ul{list-style:none;padding:0;margin:0}
+footer.site li{margin-bottom:.45rem;font-size:.88rem}
+footer.site a{color:#c8d2ea}
+footer.site a:hover{color:#ffd28a}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1rem;font-size:.82rem;color:#93a1c4;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+@media (max-width:820px){.foot-grid{grid-template-columns:1fr 1fr}}
+@media (max-width:520px){.foot-grid{grid-template-columns:1fr}}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top"><span class="dot"></span>vomic漫画</a>
+    <button class="menu-btn" id="menuBtn" aria-label="展开导航菜单" aria-expanded="false">☰</button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" class="active">首页</a></li>
+        <li><a href="#hot">热门作品</a></li>
+        <li><a href="#rank">连载榜单</a></li>
+        <li><a href="#feature">平台优势</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <div class="nav-tools">
+      <form class="search-box" id="searchForm" role="search">
+        <input type="search" id="searchInput" placeholder="搜索漫画作品" aria-label="搜索漫画作品">
+        <button type="submit">搜索</button>
+      </form>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="wrap hero-inner">
+      <div>
+        <h1>vomic漫画官网首页：让每一次翻页都值得等待的<em>正版漫画阅读</em>平台</h1>
+        <p class="lead">vomic漫画专注为漫画爱好者提供清晰流畅的在线阅读体验。这里聚合了热血、恋爱、悬疑、日常、奇幻等多元题材作品，坚持连载同步更新、章节分类清晰、阅读器轻量无干扰，帮助你在碎片时间里迅速找到想追的那一本。</p>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="#hot">浏览热门作品</a>
+          <a class="btn btn-ghost" href="#rank">查看连载榜单</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>12,600+</b><span>在线漫画作品</span></div>
+          <div><b>28.4万</b><span>注册读者</span></div>
+          <div><b>每日更新</b><span>同步连载章节</span></div>
+          <div><b>4.8 / 5</b><span>读者满意度</span></div>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="本周主推作品">
+        <img src="https://picsum.photos/seed/vomic-feature/720/450" alt="vomic漫画本周主推的连载作品封面展示">
+        <div class="hero-card-txt">
+          <strong>本周主推 ·《雾港回声》</strong><br>
+          悬疑推理热门新作，每周三、周六准时更新，已连载 46 话。
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- Hot works -->
+  <section id="hot" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Hot Picks</span>
+        <h2>热门作品推荐</h2>
+        <p>根据读者阅读时长、追更率与收藏量综合排序，精选近期最受欢迎的漫画作品。你可以按题材筛选，也可以直接搜索作品名称。</p>
+      </div>
+
+      <div class="filters" id="filters" role="group" aria-label="作品题材筛选">
+        <button class="chip active" data-cat="all">全部</button>
+        <button class="chip" data-cat="热血">热血</button>
+        <button class="chip" data-cat="恋爱">恋爱</button>
+        <button class="chip" data-cat="悬疑">悬疑</button>
+        <button class="chip" data-cat="奇幻">奇幻</button>
+        <button class="chip" data-cat="日常">日常</button>
+      </div>
+      <p id="searchHint" role="status" aria-live="polite"></p>
+
+      <div class="grid grid-3" id="workGrid">
+
+        <article class="card" data-cat="悬疑" data-title="雾港回声">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/vomic-w1/640/400" alt="悬疑漫画《雾港回声》的港口迷雾场景插图">
+            <span class="badge">悬疑 · 连载中</span>
+          </div>
+          <div class="card-body">
+            <h3>雾港回声</h3>
+            <p>一座被长久浓雾笼罩的港口城市，接连出现的旧案线索牵出层层谜团。主角以档案整理员的身份介入调查，节奏紧凑，伏笔回收利落。</p>
+            <div class="meta">
+              <button class="like-btn" data-like="3">♡ <span class="num">3</span></button>
+              <button class="fav-btn" data-fav>收藏</button>
+              <span>更新至 46 话</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="热血" data-title="逐光少年">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/vomic-w2/640/400" alt="热血漫画《逐光少年》中少年在赛场奔跑的画面">
+            <span class="badge">热血 · 连载中</span>
+          </div>
+          <div class="card-body">
+            <h3>逐光少年</h3>
+            <p>一支濒临解散的高中田径队，在低年级新人的带动下重新找到方向。作品把竞技压力与少年之间的信任关系刻画得细腻又有力。</p>
+            <div class="meta">
+              <button class="like-btn" data-like="12">♡ <span class="num">12</span></button>
+              <button class="fav-btn" data-fav>收藏</button>
+              <span>更新至 88 话</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="恋爱" data-title="春末的第七封信">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/vomic-w3/640/400" alt="恋爱漫画《春末的第七封信》中樱花树下的书信场景">
+            <span class="badge">恋爱 · 连载中</span>
+          </div>
+          <div class="card-body">
+            <h3>春末的第七封信</h3>
+            <p>两位因社团活动结识的室友，用旧式信箱交换心事。故事以书信串起季节变化，情绪克制，读来温暖。</p>
+            <div class="meta">
+              <button class="like-btn" data-like="8">♡ <span class="num">8</span></button>
+              <button class="fav-btn" data-fav>收藏</button>
+              <span>更新至 62 话</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="奇幻" data-title="星轨旅店">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/vomic-w4/640/400" alt="奇幻漫画《星轨旅店》中漂浮在云层上的旅店插画">
+            <span class="badge">奇幻 · 连载中</span>
+          </div>
+          <div class="card-body">
+            <h3>星轨旅店</h3>
+            <p>只在满月之夜开门的神秘旅店，接待着来自不同星球的旅人。单元式叙事结构，每一话都是一个独立而完整的小故事。</p>
+            <div class="meta">
+              <button class="like-btn" data-like="21">♡ <span class="num">21</span></button>
+              <button class="fav-btn" data-fav>收藏</button>
+              <span>更新至 34 话</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="日常" data-title="巷口三十七度">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/vomic-w5/640/400" alt="日常漫画《巷口三十七度》中街角咖啡馆的日常场景">
+            <span class="badge">日常 · 连载中</span>
+          </div>
+          <div class="card-body">
+            <h3>巷口三十七度</h3>
+            <p>经营小咖啡馆的老板与常客之间的日常对话，节奏舒缓，画面留白充分，适合通勤路上轻松阅读。</p>
+            <div class="meta">
+              <button class="like-btn" data-like="5">♡ <span class="num">5</span></button>
+              <button class="fav-btn" data-fav>收藏</button>
+              <span>更新至 120 话</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="悬疑" data-title="无声档案室">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/vomic-w6/640/400" alt="悬疑漫画《无声档案室》中堆满档案的昏暗房间场景">
+            <span class="badge">悬疑 · 连载中</span>
+          </div>
+          <div class="card-body">
+            <h3>无声档案室</h3>
+            <p>一间长期无人使用的档案室，成为调查一切线索的起点。画面考据严谨，节奏推进平稳，适合喜欢慢热推理的读者。</p>
+            <div class="meta">
+              <button class="like-btn" data-like="9">♡ <span class="num">9</span></button>
+              <button class="fav-btn" data-fav>收藏</button>
+              <span>更新至 51 话</span>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Rank -->
+  <section id="rank">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Weekly Rank</span>
+        <h2>连载榜单与更新速览</h2>
+        <p>榜单每周一更新，统计维度包括人均阅读时长、追更完成率与收藏增长。榜单仅供参考，vomic漫画始终鼓励读者按自己的口味挑选作品。</p>
+      </div>
+      <div class="rank-grid">
+        <div class="rank-item"><div class="rank-no">1</div><div><h3>雾港回声</h3><p>悬疑｜人气指数 98.6｜周三、周六更新</p></div></div>
+        <div class="rank-item"><div class="rank-no">2</div><div><h3>逐光少年</h3><p>热血｜人气指数 95.2｜周五更新</p></div></div>
+        <div class="rank-item"><div class="rank-no">3</div><div><h3>星轨旅店</h3><p>奇幻｜人气指数 92.7｜周二更新</p></div></div>
+        <div class="rank-item"><div class="rank-no">4</div><div><h3>春末的第七封信</h3><p>恋爱｜人气指数 90.1｜周四更新</p></div></div>
+        <div class="rank-item"><div class="rank-no">5</div><div><h3>无声档案室</h3><p>悬疑｜人气指数 88.4｜周日更新</p></div></div>
+        <div class="rank-item"><div class="rank-no">6</div><div><h3>巷口三十七度</h3><p>日常｜人气指数 86.9｜随机更新</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Feature split -->
+  <section id="feature" class="alt">
+    <div class="wrap">
+      <div class="split">
+        <div>
+          <span class="kicker">Reading Experience</span>
+          <h2>在 vomic漫画，阅读是一件很轻的事</h2>
+          <p>我们把大量精力放在阅读器本身：开图速度、翻页手感、章节切换的连贯性，以及长时间阅读的视觉舒适度。没有弹窗打断，没有无关推荐干扰，你只需要专注于眼前的画面与故事。</p>
+          <p>针对移动端，阅读器支持单手翻页、亮度快速调节与横向滚动模式；针对大屏设备，则提供双页跨屏与书签定位。离线缓存功能让你在通勤或旅途中也能继续追更。</p>
+          <p>与此同时，vomic漫画提供清晰的章节导航和历史记录，曾经读到哪一话、哪一页都会自动记住，再也不必反复寻找。</p>
+          <div class="btn-row">
+            <a class="btn btn-primary" href="#faq">了解会员权益</a>
+            <a class="btn btn-ghost" style="background:#e8eefe;color:var(--brand-deep);border-color:var(--line)" href="#hot">继续挑选作品</a>
+          </div>
+        </div>
+        <div>
+          <img src="https://picsum.photos/seed/vomic-reader/800/600" alt="vomic漫画阅读器在平板设备上展示双页漫画的界面效果">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Advantages -->
+  <section>
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Why Vomic</span>
+        <h2>平台核心优势</h2>
+        <p>从内容供给到阅读体验，再到社区氛围，vomic漫画希望把每个环节都做得更扎实一些。</p>
+      </div>
+      <div class="feature-grid">
+        <div class="feature">
+          <div class="ico">📚</div>
+          <h3>正版内容体系</h3>
+          <p>与大量创作者和工作室保持长期合作，作品来源清晰，连载进度与原作同步，读者可以放心追更。</p>
+        </div>
+        <div class="feature">
+          <div class="ico">⚡</div>
+          <h3>轻量阅读器</h3>
+          <p>预加载与图片压缩策略结合，在弱网环境下也能保持稳定的开图速度，减少等待带来的体验损耗。</p>
+        </div>
+        <div class="feature">
+          <div class="ico">🔍</div>
+          <h3>分类与检索</h3>
+          <p>题材、更新频率、完结状态、人气区间多维度筛选，帮助你更快找到符合口味的那一类作品。</p>
+        </div>
+        <div class="feature">
+          <div class="ico">💬</div>
+          <h3>读者社区</h3>
+          <p>每话章节下方都有讨论区，读者可以交流剧情猜想、分享同人创作，社区氛围友好有序。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Community -->
+  <section class="alt">
+    <div class="wrap">
+      <div class="community">
+        <div>
+          <span class="kicker" style="color:#ffd28a">Community</span>
+          <h2>和三十万漫画读者一起追更</h2>
+          <p>在 vomic漫画，漫画不只是单向阅读。你可以为喜欢的作品点赞、加入追更列表、在章节讨论区留下自己的解读，也可以在"本月新作"里发现尚未走红但质量出众的新作。社区鼓励理性讨论与原创分享，管理团队会对刷屏与剧透内容进行及时处理。</p>
+          <div class="stat-row">
+            <div><b>28.4万</b><span>注册读者</span></div>
+            <div><b>190万+</b><span>月度阅读人次</span></div>
+            <div><b>4.6万</b><span>社区原创内容</span></div>
+          </div>
+        </div>
+        <aside>
+          <img src="https://picsum.photos/seed/vomic-community/700/560" alt="vomic漫画读者社区交流与章节讨论界面示意" style="border-radius:14px;aspect-ratio:5/4;object-fit:cover;width:100%">
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">FAQ</span>
+        <h2>关于 vomic漫画的常见问题</h2>
+        <p>以下问题来自读者咨询中频率较高的部分，涵盖账号、阅读、会员与内容更新等方面。</p>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">vomic漫画是否需要注册才能阅读？<span class="arrow">▾</span></button>
+        <div class="faq-a">大部分免费章节无需注册即可直接阅读。若希望使用追更列表、阅读历史同步、收藏与评论功能，则需要注册账号。会员还可解锁提前看与高清画质等权益。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">新章节一般什么时候更新？<span class="arrow">▾</span></button>
+        <div class="faq-a">不同作品的更新频率由作者与工作室安排，多数热门连载采用周更或双周更，具体更新时间会显示在作品详情页的"更新计划"栏中。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">会员权益包含哪些内容？<span class="arrow">▾</span></button>
+        <div class="faq-a">会员可享受高清画质、部分作品提前看、离线缓存数量提升以及无广告阅读体验。会员按自然月计费，可随时在账号设置中调整订阅状态。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">如何把喜欢的作品加入追更？<span class="arrow">▾</span></button>
+        <div class="faq-a">在作品卡片或详情页点击"追更"或"收藏"按钮即可加入个人列表，后续有新章节更新时会在消息中心提醒你。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">平台对原创作者有哪些支持？<span class="arrow">▾</span></button>
+        <div class="faq-a">vomic漫画设有新人扶持计划与专题推荐位，帮助优质新作获得更多曝光；同时提供版税结算、数据分析与读者反馈整理等配套服务。</div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>vomic漫画</h4>
+        <p style="font-size:.88rem">vomic漫画官网首页，正版漫画在线阅读平台，坚持连载同步与轻量阅读体验，让每一部好作品都能被更多读者看见。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#hot">热门作品推荐</a></li>
+          <li><a href="#rank">连载榜单</a></li>
+          <li><a href="#feature">平台优势</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>作品题材</h4>
+        <ul>
+          <li><a href="#hot">热血漫画</a></li>
+          <li><a href="#hot">恋爱漫画</a></li>
+          <li><a href="#hot">悬疑漫画</a></li>
+          <li><a href="#hot">奇幻漫画</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关于我们</h4>
+        <ul>
+          <li><a href="#faq">会员权益说明</a></li>
+          <li><a href="#feature">阅读器使用指南</a></li>
+          <li><a href="#faq">作者合作计划</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 vomic漫画 版权所有</span>
+      <span>正版授权 · 未成年人请在监护人陪同下阅读</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="backtop" id="backtop" aria-label="回到页面顶部">↑</button>
+
+<script>
+(function(){
+  // 移动端导航折叠
+  var menuBtn=document.getElementById('menuBtn');
+  var mainNav=document.getElementById('mainNav');
+  menuBtn.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded',open?'true':'false');
+    menuBtn.textContent=open?'✕':'☰';
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      if(window.innerWidth<=900){mainNav.classList.remove('open');menuBtn.textContent='☰';menuBtn.setAttribute('aria-expanded','false');}
+      mainNav.querySelectorAll('a').forEach(function(x){x.classList.remove('active');});
+      a.classList.add('active');
+    });
+  });
+
+  // Toast
+  var toast=document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2000);
+  }
+
+  // 点赞
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var n=btn.querySelector('.num');
+      var cur=parseInt(n.textContent,10);
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        n.textContent=cur-1;
+        btn.firstChild.textContent='♡ ';
+      }else{
+        btn.classList.add('liked');
+        n.textContent=cur+1;
+        btn.firstChild.textContent='♥ ';
+        showToast('已为这部作品点赞');
+      }
+    });
+  });
+
+  // 收藏状态切换
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var saved=btn.classList.toggle('saved');
+      btn.textContent=saved?'已收藏':'收藏';
+      showToast(saved?'已加入追更列表':'已从追更列表移除');
+    });
+  });
+
+  // 标签筛选
+  var activeCat='all';
+  var chips=document.querySelectorAll('#filters .chip');
+  var cards=Array.prototype.slice.call(document.querySelectorAll('#workGrid .card'));
+  var hint=document.getElementById('searchHint');
+  var searchKw='';
+
+  function applyFilter(){
+    var visible=0;
+    cards.forEach(function(card){
+      var okCat=(activeCat==='all'||card.dataset.cat===activeCat);
+      var okKw=(!searchKw||card.dataset.title.toLowerCase().indexOf(searchKw)>-1);
+      var show=okCat&&okKw;
+      card.style.display=show?'':'none';
+      if(show)visible++;
+    });
+    if(searchKw){
+      hint.style.display='block';
+      hint.textContent=visible?'搜索到 '+visible+' 部与「'+searchKw+'」相关的作品':'未找到与「'+searchKw+'」相关的作品，可换个关键词试试';
+    }else{
+      hint.style.display='none';
+    }
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');});
+      chip.classList.add('active');
+      activeCat=chip.dataset.cat;
+      applyFilter();
+    });
+  });
+
+  // 搜索过滤
+  var searchForm=document.getElementById('searchForm');
+  var searchInput=document.getElementById('searchInput');
+  searchForm.addEventListener('submit',function(e){
+    e.preventDefault();
+    searchKw=searchInput.value.trim().toLowerCase();
+    applyFilter();
+    if(searchKw){
+      document.getElementById('hot').scrollIntoView({behavior:'smooth'});
+    }else{
+      showToast('请输入要搜索的漫画名称');
+    }
+  });
+  searchInput.addEventListener('input',function(){
+    if(searchInput.value.trim()===''){
+      searchKw='';
+      applyFilter();
+    }
+  });
+
+  // FAQ 展开折叠
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click',function(){
+      var item=q.parentElement;
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  // 回到顶部
+  var backtop=document.getElementById('backtop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){backtop.classList.add('show');}else{backtop.classList.remove('show');}
+  });
+  backtop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
