@@ -1,0 +1,1012 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>抖音主播中心主播版_开播工具与数据后台_直播运营指南</title>
+<meta name="description" content="抖音主播中心主播版官方指南，详解开播准备、流量扶持、数据复盘与粉丝运营，助力主播高效开播稳定涨粉与变现。">
+<meta name="keywords" content="抖音主播中心主播版,开播工具,直播数据后台,主播运营">
+<link rel="canonical" href="https://www.douyin-zhubozhongxin.example/">
+<meta property="og:title" content="抖音主播中心主播版_开播工具与数据后台_直播运营指南">
+<meta property="og:description" content="抖音主播中心主播版操作指南与运营方法论，覆盖开播前准备、直播中运营、下播后复盘全链路。">
+<meta property="og:type" content="website">
+<style>
+  :root{
+    --brand:#ff2d55;
+    --brand-dark:#d81e4a;
+    --brand-soft:#fff0f3;
+    --accent:#00c2b8;
+    --ink:#14161f;
+    --ink-2:#3a3f4f;
+    --muted:#6b7280;
+    --line:#e8eaf0;
+    --bg:#f7f8fb;
+    --card:#ffffff;
+    --radius:16px;
+    --shadow:0 8px 28px rgba(20,22,31,.08);
+    --shadow-hover:0 14px 40px rgba(255,45,85,.16);
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+  body{
+    margin:0;
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.8;
+    font-size:16px;
+  }
+  img{max-width:100%;height:auto;display:block}
+  a{color:var(--brand-dark);text-decoration:none}
+  a:hover{text-decoration:underline}
+  a:focus-visible,button:focus-visible{outline:3px solid rgba(0,194,184,.6);outline-offset:2px;border-radius:6px}
+  ::selection{background:rgba(255,45,85,.18)}
+  .wrap{width:min(1180px,92vw);margin:0 auto}
+
+  /* header */
+  header.site{
+    position:sticky;top:0;z-index:60;
+    background:rgba(255,255,255,.92);
+    backdrop-filter:saturate(160%) blur(12px);
+    border-bottom:1px solid var(--line);
+  }
+  .navbar{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:64px}
+  .logo{display:flex;align-items:center;gap:.5rem;font-weight:800;font-size:1.12rem;letter-spacing:.3px;color:var(--ink)}
+  .logo .dot{width:28px;height:28px;border-radius:9px;background:linear-gradient(135deg,var(--brand),#ff7a94);display:grid;place-items:center;color:#fff;font-size:.86rem;box-shadow:0 4px 12px rgba(255,45,85,.4)}
+  .logo span.mark{color:var(--brand)}
+  nav.main{display:flex;gap:.2rem;flex-wrap:wrap}
+  nav.main a{
+    padding:.45rem .72rem;border-radius:10px;color:var(--ink-2);font-size:.94rem;font-weight:600;
+    transition:background .2s,color .2s;
+  }
+  nav.main a:hover{background:var(--brand-soft);color:var(--brand-dark);text-decoration:none}
+  nav.main a.active{background:var(--brand);color:#fff}
+  .nav-actions{display:flex;align-items:center;gap:.55rem}
+  .icon-btn{
+    width:38px;height:38px;border-radius:11px;border:1px solid var(--line);background:#fff;
+    display:grid;place-items:center;cursor:pointer;color:var(--ink-2);font-size:1rem;transition:.2s;
+  }
+  .icon-btn:hover{border-color:var(--brand);color:var(--brand);transform:translateY(-1px)}
+  .hamburger{display:none}
+  .mobile-nav{
+    display:none;padding:.6rem 0 1rem;border-top:1px solid var(--line);
+  }
+  .mobile-nav.open{display:block}
+  .mobile-nav a{display:block;padding:.62rem .8rem;border-radius:10px;color:var(--ink-2);font-weight:600}
+  .mobile-nav a:hover{background:var(--brand-soft);color:var(--brand-dark);text-decoration:none}
+
+  /* hero */
+  .hero{
+    position:relative;overflow:hidden;
+    background:linear-gradient(150deg,#1b1030 0%,#2a1038 42%,#4a1236 100%);
+    color:#fff;
+  }
+  .hero::after{
+    content:"";position:absolute;inset:auto -10% -40% 55%;height:120%;width:70%;
+    background:radial-gradient(circle at 30% 30%,rgba(255,45,85,.55),transparent 62%);
+    filter:blur(10px);pointer-events:none;
+  }
+  .hero-inner{position:relative;z-index:2;display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center;padding:3.6rem 0 4rem}
+  .pill{
+    display:inline-flex;align-items:center;gap:.45rem;padding:.3rem .8rem;border-radius:999px;
+    background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.22);
+    font-size:.82rem;font-weight:600;letter-spacing:.4px;
+  }
+  .pill .live{width:8px;height:8px;border-radius:50%;background:#ff5a7a;box-shadow:0 0 0 4px rgba(255,90,122,.25);animation:pulse 1.8s infinite}
+  @keyframes pulse{0%,100%{box-shadow:0 0 0 4px rgba(255,90,122,.25)}50%{box-shadow:0 0 0 8px rgba(255,90,122,0)}}
+  h1{font-size:clamp(1.75rem,3.6vw,2.7rem);line-height:1.28;margin:.9rem 0 .7rem;font-weight:800}
+  h1 em{font-style:normal;color:#ffb3c2}
+  .hero p.lead{font-size:1.02rem;color:rgba(255,255,255,.82);margin:0 0 1.5rem;max-width:34em}
+  .cta-row{display:flex;gap:.7rem;flex-wrap:wrap}
+  .btn{
+    display:inline-flex;align-items:center;gap:.4rem;padding:.72rem 1.3rem;border-radius:12px;
+    font-weight:700;font-size:.95rem;cursor:pointer;border:1px solid transparent;transition:.22s;
+  }
+  .btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 22px rgba(255,45,85,.38)}
+  .btn-primary:hover{background:#ff476b;transform:translateY(-2px);text-decoration:none}
+  .btn-ghost{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.3)}
+  .btn-ghost:hover{background:rgba(255,255,255,.2);text-decoration:none}
+  .hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.7rem;margin-top:1.8rem}
+  .hero-stats div{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);border-radius:13px;padding:.75rem .8rem}
+  .hero-stats b{display:block;font-size:1.3rem;color:#fff}
+  .hero-stats span{font-size:.78rem;color:rgba(255,255,255,.68)}
+
+  .phone{
+    background:linear-gradient(160deg,#ffffff,#f2f3f8);
+    border-radius:26px;padding:.85rem;box-shadow:0 26px 60px rgba(0,0,0,.45);
+    max-width:340px;margin-left:auto;border:1px solid rgba(255,255,255,.6);
+  }
+  .phone-screen{background:#fff;border-radius:20px;overflow:hidden;border:1px solid var(--line)}
+  .phone-top{display:flex;align-items:center;justify-content:space-between;padding:.6rem .8rem;background:var(--brand);color:#fff;font-size:.8rem;font-weight:700}
+  .phone-body{padding:.8rem}
+  .metric-row{display:grid;grid-template-columns:repeat(3,1fr);gap:.45rem;margin-bottom:.7rem}
+  .metric{background:var(--brand-soft);border-radius:10px;padding:.5rem;text-align:center}
+  .metric b{display:block;font-size:1rem;color:var(--brand-dark)}
+  .metric span{font-size:.68rem;color:var(--muted)}
+  .chart{height:92px;border-radius:12px;background:linear-gradient(180deg,#fff0f3,#fff);border:1px solid var(--line);display:flex;align-items:flex-end;gap:5px;padding:.5rem;margin-bottom:.65rem}
+  .chart i{flex:1;background:linear-gradient(180deg,#ff6d8c,var(--brand));border-radius:4px 4px 0 0;display:block;animation:grow .9s ease both;transform-origin:bottom}
+  @keyframes grow{from{transform:scaleY(.15);opacity:.3}to{transform:scaleY(1);opacity:1}}
+  .task{display:flex;align-items:center;gap:.5rem;font-size:.78rem;color:var(--ink-2);padding:.42rem .55rem;border-radius:9px;background:#f6f7fb;margin-bottom:.35rem}
+  .task i{width:16px;height:16px;border-radius:50%;background:var(--accent);display:grid;place-items:center;color:#fff;font-size:.6rem;font-style:normal;flex:0 0 auto}
+
+  /* sections */
+  section{padding:3.4rem 0}
+  .sec-head{max-width:52rem;margin-bottom:1.9rem}
+  .eyebrow{color:var(--brand-dark);font-weight:800;font-size:.82rem;letter-spacing:1.4px;text-transform:uppercase}
+  h2{font-size:clamp(1.4rem,2.6vw,2rem);line-height:1.35;margin:.35rem 0 .6rem;font-weight:800}
+  h3{font-size:1.12rem;margin:.2rem 0 .5rem;font-weight:800}
+  .sec-head p{color:var(--muted);margin:0}
+
+  .grid{display:grid;gap:1.1rem}
+  .g3{grid-template-columns:repeat(3,1fr)}
+  .g2{grid-template-columns:repeat(2,1fr)}
+  .g4{grid-template-columns:repeat(4,1fr)}
+
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:1.3rem;box-shadow:var(--shadow);transition:transform .25s,box-shadow .25s,border-color .25s;
+  }
+  .card:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover);border-color:#ffd3dd}
+  .card .ico{
+    width:46px;height:46px;border-radius:13px;display:grid;place-items:center;font-size:1.25rem;
+    background:var(--brand-soft);color:var(--brand-dark);margin-bottom:.8rem;
+  }
+  .card p{color:var(--ink-2);margin:.2rem 0 0;font-size:.95rem}
+  .card ul{margin:.6rem 0 0;padding-left:1.1rem;color:var(--ink-2);font-size:.93rem}
+  .card li{margin:.22rem 0}
+
+  /* feature split */
+  .split{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center}
+  .split .media{border-radius:20px;overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line);background:#fff}
+  .split .media img{width:100%;aspect-ratio:16/11;object-fit:cover}
+
+  /* filter + search */
+  .toolbar{display:flex;gap:.7rem;flex-wrap:wrap;align-items:center;justify-content:space-between;margin-bottom:1.4rem}
+  .search-box{display:flex;align-items:center;gap:.5rem;background:#fff;border:1px solid var(--line);border-radius:12px;padding:.45rem .8rem;min-width:260px;flex:1 1 240px;max-width:380px}
+  .search-box input{border:0;outline:0;font-size:.94rem;flex:1;background:transparent;color:var(--ink);font-family:inherit}
+  .chips{display:flex;gap:.45rem;flex-wrap:wrap}
+  .chip{
+    padding:.4rem .85rem;border-radius:999px;border:1px solid var(--line);background:#fff;
+    font-size:.86rem;font-weight:600;color:var(--ink-2);cursor:pointer;transition:.2s;
+  }
+  .chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+  .chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+  .count-note{font-size:.86rem;color:var(--muted)}
+  .empty{display:none;text-align:center;color:var(--muted);padding:2rem;background:#fff;border:1px dashed var(--line);border-radius:14px}
+  .empty.show{display:block}
+
+  .article-card{display:flex;flex-direction:column;gap:.6rem}
+  .tag{display:inline-block;font-size:.74rem;font-weight:700;color:var(--brand-dark);background:var(--brand-soft);padding:.15rem .58rem;border-radius:999px}
+  .article-card h3{font-size:1.04rem;line-height:1.5}
+  .article-card .meta{font-size:.8rem;color:var(--muted)}
+  .article-card .acts{display:flex;gap:.4rem;align-items:center;margin-top:auto;padding-top:.6rem;border-top:1px dashed var(--line);flex-wrap:wrap}
+  .act{
+    display:inline-flex;align-items:center;gap:.32rem;padding:.32rem .68rem;border-radius:999px;
+    border:1px solid var(--line);background:#fff;font-size:.82rem;color:var(--ink-2);cursor:pointer;font-weight:600;
+    transition:.18s;font-family:inherit;
+  }
+  .act:hover{border-color:var(--brand);color:var(--brand-dark);background:var(--brand-soft)}
+  .act.liked{background:var(--brand);border-color:var(--brand);color:#fff}
+  .act.saved{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-dark)}
+  .act.copied{background:var(--accent);border-color:var(--accent);color:#fff}
+
+  /* timeline */
+  .timeline{display:grid;gap:1rem;grid-template-columns:repeat(4,1fr)}
+  .step{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;position:relative;box-shadow:var(--shadow);transition:.25s}
+  .step:hover{transform:translateY(-4px);box-shadow:var(--shadow-hover)}
+  .step .no{font-size:2rem;font-weight:800;color:var(--brand-soft);line-height:1;margin-bottom:.3rem;-webkit-text-stroke:1px #ffc2ce}
+  .step p{color:var(--ink-2);font-size:.93rem;margin:.3rem 0 0}
+
+  /* faq */
+  details{background:#fff;border:1px solid var(--line);border-radius:13px;padding:.2rem 1rem;margin-bottom:.6rem;box-shadow:0 4px 14px rgba(20,22,31,.04)}
+  details[open]{border-color:#ffd3dd;box-shadow:var(--shadow)}
+  summary{cursor:pointer;font-weight:700;padding:.8rem 0;list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center;font-size:.98rem}
+  summary::-webkit-details-marker{display:none}
+  summary::after{content:"＋";color:var(--brand);font-weight:800;transition:transform .2s}
+  details[open] summary::after{content:"－"}
+  details p{color:var(--ink-2);font-size:.94rem;margin:0 0 .9rem}
+
+  /* comment */
+  .comment-box{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;box-shadow:var(--shadow)}
+  .comment{display:flex;gap:.7rem;padding:.8rem 0;border-bottom:1px dashed var(--line)}
+  .comment:last-child{border-bottom:0}
+  .avatar{width:38px;height:38px;border-radius:50%;flex:0 0 auto;object-fit:cover;background:var(--brand-soft)}
+  .comment b{font-size:.9rem}
+  .comment p{margin:.15rem 0 0;font-size:.92rem;color:var(--ink-2)}
+  .comment .meta{font-size:.78rem;color:var(--muted)}
+  .more-comments{display:none}
+  .more-comments.show{display:block}
+
+  /* subscribe band */
+  .band{background:linear-gradient(130deg,#1b1030,#42113a);color:#fff;border-radius:24px;padding:2.2rem;display:grid;grid-template-columns:1.2fr .8fr;gap:1.6rem;align-items:center;box-shadow:0 18px 50px rgba(27,16,48,.35)}
+  .band h2{margin-top:0}
+  .band p{color:rgba(255,255,255,.78);margin:0}
+  .sub-form{display:flex;gap:.5rem;flex-wrap:wrap}
+  .sub-form input{flex:1 1 180px;padding:.72rem .9rem;border-radius:12px;border:1px solid rgba(255,255,255,.28);background:rgba(255,255,255,.1);color:#fff;font-size:.94rem;font-family:inherit;outline:0}
+  .sub-form input::placeholder{color:rgba(255,255,255,.6)}
+  .sub-form input:focus{border-color:#ff8aa2;background:rgba(255,255,255,.16)}
+
+  /* footer */
+  footer.site{background:#12141c;color:#c6cad6;padding:3rem 0 1.5rem;margin-top:1rem}
+  .footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem}
+  footer.site h4{color:#fff;font-size:.96rem;margin:0 0 .7rem}
+  footer.site a{color:#c6cad6;font-size:.9rem}
+  footer.site a:hover{color:#fff}
+  footer.site ul{list-style:none;padding:0;margin:0}
+  footer.site li{margin:.4rem 0}
+  .copyright{border-top:1px solid #262a38;margin-top:2rem;padding-top:1.2rem;font-size:.84rem;color:#8b91a3;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+  /* floating */
+  #toTop{
+    position:fixed;right:max(18px,3vw);bottom:24px;width:46px;height:46px;border-radius:14px;border:0;
+    background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;box-shadow:0 10px 26px rgba(255,45,85,.45);
+    opacity:0;pointer-events:none;transform:translateY(10px);transition:.28s;z-index:70;
+  }
+  #toTop.show{opacity:1;pointer-events:auto;transform:translateY(0)}
+  .toast{
+    position:fixed;left:50%;bottom:34px;transform:translate(-50%,20px);
+    background:rgba(20,22,31,.94);color:#fff;padding:.65rem 1.1rem;border-radius:999px;font-size:.88rem;
+    opacity:0;pointer-events:none;transition:.3s;z-index:90;box-shadow:0 10px 30px rgba(0,0,0,.25);
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0)}
+
+  /* modal */
+  .modal-mask{
+    position:fixed;inset:0;background:rgba(15,16,24,.55);backdrop-filter:blur(3px);
+    display:none;place-items:center;z-index:100;padding:1rem;
+  }
+  .modal-mask.show{display:grid}
+  .modal{
+    background:#fff;border-radius:18px;padding:1.6rem;width:min(460px,100%);box-shadow:0 30px 70px rgba(0,0,0,.35);
+    animation:pop .22s ease;
+  }
+  @keyframes pop{from{transform:scale(.94);opacity:0}to{transform:scale(1);opacity:1}}
+  .modal h3{margin-top:0}
+  .modal p{color:var(--ink-2);font-size:.94rem}
+  .modal .close-row{display:flex;justify-content:flex-end;margin-top:1rem}
+
+  /* responsive */
+  @media (max-width:1024px){
+    .hero-inner{grid-template-columns:1fr;padding:2.6rem 0 3rem}
+    .phone{margin:0 auto}
+    .g4{grid-template-columns:repeat(2,1fr)}
+    .timeline{grid-template-columns:repeat(2,1fr)}
+    .footer-grid{grid-template-columns:1fr 1fr}
+    .band{grid-template-columns:1fr;padding:1.7rem}
+  }
+  @media (max-width:768px){
+    nav.main{display:none}
+    .hamburger{display:grid}
+    .g3,.g2,.g4{grid-template-columns:1fr}
+    .split{grid-template-columns:1fr}
+    .hero-stats{grid-template-columns:repeat(3,1fr);gap:.5rem}
+    section{padding:2.4rem 0}
+    body{font-size:15.5px}
+  }
+  @media (max-width:480px){
+    .timeline{grid-template-columns:1fr}
+    .hero-stats{grid-template-columns:1fr 1fr}
+    .footer-grid{grid-template-columns:1fr}
+    .search-box{min-width:0;width:100%}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap">
+    <div class="navbar">
+      <a class="logo" href="#top" aria-label="抖音主播中心主播版首页">
+        <span class="dot" aria-hidden="true">播</span>
+        <span>抖音<span class="mark">主播中心</span>主播版</span>
+      </a>
+      <nav class="main" aria-label="主导航">
+        <a href="#overview" class="active">产品概览</a>
+        <a href="#features">核心能力</a>
+        <a href="#workflow">开播流程</a>
+        <a href="#library">运营指南</a>
+        <a href="#faq">常见问题</a>
+        <a href="#comments">主播口碑</a>
+      </nav>
+      <div class="nav-actions">
+        <a class="btn btn-primary" href="#subscribe" style="padding:.55rem 1rem;font-size:.88rem">立即体验</a>
+        <button class="icon-btn hamburger" id="navToggle" aria-label="展开导航菜单" aria-expanded="false">☰</button>
+      </div>
+    </div>
+    <nav class="mobile-nav" id="mobileNav" aria-label="移动端导航">
+      <a href="#overview">产品概览</a>
+      <a href="#features">核心能力</a>
+      <a href="#workflow">开播流程</a>
+      <a href="#library">运营指南</a>
+      <a href="#faq">常见问题</a>
+      <a href="#comments">主播口碑</a>
+      <a href="#subscribe">立即体验</a>
+    </nav>
+  </div>
+</header>
+
+<span id="top"></span>
+
+<section class="hero">
+  <div class="wrap hero-inner">
+    <div>
+      <span class="pill"><i class="live" aria-hidden="true"></i>2026 新版主播工作台</span>
+      <h1>抖音主播中心主播版：把<em>开播、涨粉、复盘</em>放进一个工作台</h1>
+      <p class="lead">抖音主播中心主播版面向新人主播与成熟直播间，整合开播工具、流量分析、粉丝管理和收益看板，让每一次开播都有数据可依、有路径可循。</p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="#features">查看核心能力</a>
+        <a class="btn btn-ghost" href="#library">进入运营指南</a>
+      </div>
+      <div class="hero-stats">
+        <div><b>7 天</b><span>新开播流量观察</span></div>
+        <div><b>32 秒</b><span>开播准备平均耗时</span></div>
+        <div><b>18 项</b><span>直播数据复盘指标</span></div>
+      </div>
+    </div>
+    <div class="phone" aria-hidden="true">
+      <div class="phone-screen">
+        <div class="phone-top"><span>主播中心 · 主播版</span><span>开播中</span></div>
+        <div class="phone-body">
+          <div class="metric-row">
+            <div class="metric"><b>1,286</b><span>观看人次</span></div>
+            <div class="metric"><b>62%</b><span>停留率</span></div>
+            <div class="metric"><b>+148</b><span>新增粉丝</span></div>
+          </div>
+          <div class="chart" aria-hidden="true">
+            <i style="height:38%;animation-delay:.05s"></i>
+            <i style="height:56%;animation-delay:.12s"></i>
+            <i style="height:44%;animation-delay:.19s"></i>
+            <i style="height:72%;animation-delay:.26s"></i>
+            <i style="height:88%;animation-delay:.33s"></i>
+            <i style="height:64%;animation-delay:.4s"></i>
+            <i style="height:96%;animation-delay:.47s"></i>
+          </div>
+          <div class="task"><i>✓</i>封面与标题已检测</div>
+          <div class="task"><i>✓</i>违规词扫描通过</div>
+          <div class="task"><i>✓</i>本场话题热度已同步</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="overview">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Product Overview</span>
+      <h2>为什么主播需要抖音主播中心主播版</h2>
+      <p>直播不再是打开镜头就结束的事情。开播前的选题与准备、直播中的节奏与互动、下播后的复盘与粉丝沉淀，每一环都直接影响直播间人气。抖音主播中心主播版把分散在不同入口的能力归拢到一个移动端工作台，让主播在手机上就能完成全流程操作。</p>
+    </div>
+    <div class="grid g3">
+      <article class="card">
+        <div class="ico" aria-hidden="true">🎥</div>
+        <h3>开播前的确定性</h3>
+        <p>主播中心主播版提供封面、标题、镜头参数、网络状态的一键检测，帮助主播在按下开播前就把基础问题解决掉，减少因准备不足造成的开场流失。</p>
+        <ul>
+          <li>竖屏构图与清晰度提示</li>
+          <li>常用开播场景预设</li>
+          <li>违规敏感词预检提醒</li>
+        </ul>
+      </article>
+      <article class="card">
+        <div class="ico" aria-hidden="true">📊</div>
+        <h3>直播中的实时反馈</h3>
+        <p>开播期间，主播版把在线人数变化、互动率、礼物与评论趋势以轻量卡片呈现，主播不必切屏就能判断当前节奏是否需要调整。</p>
+        <ul>
+          <li>流量波动即时提示</li>
+          <li>互动高光片段标记</li>
+          <li>话题热度与搜索词参考</li>
+        </ul>
+      </article>
+      <article class="card">
+        <div class="ico" aria-hidden="true">🧭</div>
+        <h3>下播后的复盘路径</h3>
+        <p>抖音主播中心主播版会把本场直播拆成流量、留存、互动、转化四个维度，给出可执行的优化建议，帮主播把下一次开播做得更扎实。</p>
+        <ul>
+          <li>复盘报告自动生成</li>
+          <li>历史场次横向对比</li>
+          <li>粉丝画像与活跃时段</li>
+        </ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="features" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Core Features</span>
+      <h2>抖音主播中心主播版的核心能力矩阵</h2>
+      <p>从新人开播到团队化运营，主播版的能力围绕「看得懂数据、做得出动作、留得住粉丝」三条主线展开。</p>
+    </div>
+    <div class="split" style="margin-bottom:2rem">
+      <div>
+        <h3>一、数据看板：把模糊的“感觉不错”变成清晰指标</h3>
+        <p>很多主播在开播后只记得“人挺多”，却说不清流量从哪来、在哪一环节流失。主播中心主播版的数据看板把自然推荐、搜索进入、粉丝回访三条来源拆开呈现，并结合平均停留时长与互动密度，给出本场直播的健康度判断。</p>
+        <p>看板同时支持按场次、按时段、按内容类型筛选，主播可以清楚地看到自己在晚间档与午间档的差异，也可以对比使用不同封面风格前后的点击变化，让选题决策有依据。</p>
+        <ul>
+          <li>来源流量结构拆解与占比变化</li>
+          <li>留存曲线与关键流失节点标注</li>
+          <li>互动高光时间轴，回看互动最密集的段落</li>
+        </ul>
+      </div>
+      <div class="media">
+        <img src="https://images.unsplash.com/photo-1516321497487-e288fb19713f?auto=format&fit=crop&w=900&q=80" alt="主播在镜头前查看抖音主播中心主播版数据看板并调整直播节奏" loading="lazy" width="900" height="620">
+      </div>
+    </div>
+    <div class="grid g4">
+      <article class="card">
+        <div class="ico" aria-hidden="true">🧩</div>
+        <h3>开播工具</h3>
+        <p>封面模板、标题助手、点赞特效与贴纸素材集中管理，开播前一次配置，后续场次可复用。</p>
+      </article>
+      <article class="card">
+        <div class="ico" aria-hidden="true">👥</div>
+        <h3>粉丝管理</h3>
+        <p>核心粉丝、沉默粉丝、高互动粉丝分组呈现，配合召回提醒，帮助主播维护稳定的直播间基本盘。</p>
+      </article>
+      <article class="card">
+        <div class="ico" aria-hidden="true">💰</div>
+        <h3>收益看板</h3>
+        <p>礼物、任务、活动奖励分项统计，日维度与周维度趋势一目了然，便于规划开播时长与档期。</p>
+      </article>
+      <article class="card">
+        <div class="ico" aria-hidden="true">🛟</div>
+        <h3>安全中心</h3>
+        <p>违规记录、申诉入口与规则更新集中提示，帮助主播提前规避限流风险，保持账号健康。</p>
+      </article>
+      <article class="card">
+        <div class="ico" aria-hidden="true">🎯</div>
+        <h3>任务与成长</h3>
+        <p>成长阶段路径清晰展示，每日任务与阶段目标结合，新人主播知道先补哪一块短板。</p>
+      </article>
+      <article class="card">
+        <div class="ico" aria-hidden="true">🗓️</div>
+        <h3>开播日历</h3>
+        <p>记录每场直播的时间、主题与结果，形成个人开播档案，方便回看与长期追踪。</p>
+      </article>
+      <article class="card">
+        <div class="ico" aria-hidden="true">🔍</div>
+        <h3>选题灵感</h3>
+        <p>结合热门话题与同垂类直播动向，给出可参考的选题方向与话术提示，减少临场空场。</p>
+      </article>
+      <article class="card">
+        <div class="ico" aria-hidden="true">📱</div>
+        <h3>多端协同</h3>
+        <p>手机端与电脑端数据互通，团队运营可以在电脑端查看报表，主播在手机上完成开播操作。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="workflow">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Workflow</span>
+      <h2>用抖音主播中心主播版完成一场直播的四个阶段</h2>
+      <p>把开播拆成阶段，每一步都有对应工具和检查项，直播间的稳定性就会明显提升。</p>
+    </div>
+    <div class="timeline">
+      <div class="step">
+        <div class="no">01</div>
+        <h3>准备期</h3>
+        <p>在主播中心主播版内确认封面、标题、场景与设备状态，查看本时段的热门话题，提前把开场三分钟的话题准备好。</p>
+      </div>
+      <div class="step">
+        <div class="no">02</div>
+        <h3>开播期</h3>
+        <p>开播后关注新人进入的欢迎节奏与互动密度，主播版会提示在线人数变化，帮助主播在流量进来时及时接住。</p>
+      </div>
+      <div class="step">
+        <div class="no">03</div>
+        <h3>高光期</h3>
+        <p>互动最密集的时段会自动标记，主播可结合这些标记调整后续内容的讲述顺序，把好的表现延续下去。</p>
+      </div>
+      <div class="step">
+        <div class="no">04</div>
+        <h3>复盘期</h3>
+        <p>下播后打开复盘报告，对照来源结构与留存曲线，记录三条可执行的改进动作，写进下一场的开播计划。</p>
+      </div>
+    </div>
+
+    <div class="grid g2" style="margin-top:1.6rem">
+      <article class="card">
+        <h3>给新人主播的三条建议</h3>
+        <p>第一，固定开播时段，让粉丝形成观看习惯；第二，每场直播只设置一个清晰主题，避免内容摊薄；第三，坚持在主播中心主播版里记录开播档案，连续七场后就能看出自己的稳定规律。</p>
+      </article>
+      <article class="card">
+        <h3>给成熟主播的三条建议</h3>
+        <p>第一，用历史场次对比定位流量下滑的具体环节；第二，把高互动片段拆成可复用的内容模板；第三，借助粉丝分组做精准召回，让核心观众在新场次开播时先到场。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="library" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Operations Library</span>
+      <h2>抖音主播中心主播版运营指南库</h2>
+      <p>按主题筛选或直接搜索，找到与你当前阶段最匹配的运营方法。内容会随版本更新持续补充。</p>
+    </div>
+    <div class="toolbar">
+      <div class="search-box">
+        <span aria-hidden="true">🔎</span>
+        <label for="searchInput" class="sr-only" style="position:absolute;left:-9999px">搜索运营指南</label>
+        <input id="searchInput" type="search" placeholder="搜索：流量、复盘、粉丝、话术…" autocomplete="off">
+      </div>
+      <div class="chips" id="chips" role="group" aria-label="主题筛选">
+        <button class="chip" data-tag="all" aria-pressed="true">全部</button>
+        <button class="chip" data-tag="流量" aria-pressed="false">流量</button>
+        <button class="chip" data-tag="复盘" aria-pressed="false">复盘</button>
+        <button class="chip" data-tag="粉丝" aria-pressed="false">粉丝</button>
+        <button class="chip" data-tag="话术" aria-pressed="false">话术</button>
+        <button class="chip" data-tag="收益" aria-pressed="false">收益</button>
+      </div>
+    </div>
+    <p class="count-note" id="countNote" aria-live="polite"></p>
+
+    <div class="grid g3" id="articleGrid">
+      <article class="card article-card" data-tag="流量" data-text="新人主播 首场流量 冷启动 开播节奏 主播中心">
+        <span class="tag">流量</span>
+        <h3>新人首播冷启动：如何让第一波流量留下来</h3>
+        <p>新账号开播最怕的是“人来了就走”。在抖音主播中心主播版里先看清进入来源，再用一句明确的开场自我介绍稳住前三十秒，是冷启动阶段最有效的动作。</p>
+        <div class="meta">阅读约 4 分钟 · 2026-12-01</div>
+        <div class="acts">
+          <button class="act like" type="button" aria-pressed="false">👍 <span class="n">128</span></button>
+          <button class="act save" type="button" aria-pressed="false">🔖 收藏</button>
+          <button class="act copy" type="button">🔗 复制链接</button>
+        </div>
+      </article>
+
+      <article class="card article-card" data-tag="复盘" data-text="复盘报告 停留时长 流失节点 主播中心主播版 场次对比">
+        <span class="tag">复盘</span>
+        <h3>复盘报告怎么读：三张图定位直播间问题</h3>
+        <p>打开主播中心主播版的场次复盘，先看来源结构图判断流量质量，再看留存曲线寻找流失节点，最后看互动时间轴确认高光段落，三步就能得出整改方向。</p>
+        <div class="meta">阅读约 5 分钟 · 2026-11-28</div>
+        <div class="acts">
+          <button class="act like" type="button" aria-pressed="false">👍 <span class="n">204</span></button>
+          <button class="act save" type="button" aria-pressed="false">🔖 收藏</button>
+          <button class="act copy" type="button">🔗 复制链接</button>
+        </div>
+      </article>
+
+      <article class="card article-card" data-tag="粉丝" data-text="粉丝分组 核心粉丝 召回 活跃时段 主播中心">
+        <span class="tag">粉丝</span>
+        <h3>粉丝分层运营：让老观众成为稳定到场的力量</h3>
+        <p>主播中心主播版的粉丝分组把观众分为核心、活跃与沉默三类。针对不同分组设置不同的召回节奏，比单纯追新流量更能稳住长期人气。</p>
+        <div class="meta">阅读约 4 分钟 · 2026-11-25</div>
+        <div class="acts">
+          <button class="act like" type="button" aria-pressed="false">👍 <span class="n">176</span></button>
+          <button class="act save" type="button" aria-pressed="false">🔖 收藏</button>
+          <button class="act copy" type="button">🔗 复制链接</button>
+        </div>
+      </article>
+
+      <article class="card article-card" data-tag="话术" data-text="开场话术 互动话术 欢迎语 直播间 主播中心主播版">
+        <span class="tag">话术</span>
+        <h3>三套开场话术模板，解决冷场尴尬</h3>
+        <p>有用的开场不是寒暄，而是给出留下来的理由。话术应包含身份介绍、本场主题与互动引导三个部分，在主播中心主播版的选题灵感中可以直接参考。</p>
+        <div class="meta">阅读约 3 分钟 · 2026-11-20</div>
+        <div class="acts">
+          <button class="act like" type="button" aria-pressed="false">👍 <span class="n">143</span></button>
+          <button class="act save" type="button" aria-pressed="false">🔖 收藏</button>
+          <button class="act copy" type="button">🔗 复制链接</button>
+        </div>
+      </article>
+
+      <article class="card article-card" data-tag="收益" data-text="收益看板 开播时长 档期规划 礼物 活动 主播中心">
+        <span class="tag">收益</span>
+        <h3>用收益看板规划你的开播档期</h3>
+        <p>不同时段的观众结构不同，收益效率也有差别。结合主播中心主播版的收益看板按小时统计，主播可以找到自己的高效时段并据此安排档期。</p>
+        <div class="meta">阅读约 4 分钟 · 2026-11-16</div>
+        <div class="acts">
+          <button class="act like" type="button" aria-pressed="false">👍 <span class="n">97</span></button>
+          <button class="act save" type="button" aria-pressed="false">🔖 收藏</button>
+          <button class="act copy" type="button">🔗 复制链接</button>
+        </div>
+      </article>
+
+      <article class="card article-card" data-tag="流量" data-text="封面 标题 点击率 搜索进入 自然推荐 主播中心主播版">
+        <span class="tag">流量</span>
+        <h3>封面与标题的搭配逻辑：先被看见再被点开</h3>
+        <p>封面决定第一眼的辨识度，标题决定点开的动机。把两者统一到一个明确的主题上，再配合主播中心主播版的标题助手做长度控制，点击表现会更稳定。</p>
+        <div class="meta">阅读约 4 分钟 · 2026-11-12</div>
+        <div class="acts">
+          <button class="act like" type="button" aria-pressed="false">👍 <span class="n">188</span></button>
+          <button class="act save" type="button" aria-pressed="false">🔖 收藏</button>
+          <button class="act copy" type="button">🔗 复制链接</button>
+        </div>
+      </article>
+
+      <article class="card article-card" data-tag="复盘" data-text="数据看板 横向对比 历史场次 优化建议 主播中心">
+        <span class="tag">复盘</span>
+        <h3>连续七场对比法：找到稳定规律</h3>
+        <p>单场数据偶然性大，连续七场的横向对比才能看出真实规律。主播中心主播版支持历史场次并列查看，便于发现时段、主题与时长对结果的影响。</p>
+        <div class="meta">阅读约 5 分钟 · 2026-11-08</div>
+        <div class="acts">
+          <button class="act like" type="button" aria-pressed="false">👍 <span class="n">121</span></button>
+          <button class="act save" type="button" aria-pressed="false">🔖 收藏</button>
+          <button class="act copy" type="button">🔗 复制链接</button>
+        </div>
+      </article>
+
+      <article class="card article-card" data-tag="粉丝" data-text="新观众 欢迎节奏 互动密度 停留 主播中心主播版">
+        <span class="tag">粉丝</span>
+        <h3>新观众欢迎节奏：把路过变成留下</h3>
+        <p>观众进入后三秒内的感受决定去留。主播可以在主播中心主播版里查看新观众进入的密集时段，提前准备欢迎语与互动提问，提升整体停留时长。</p>
+        <div class="meta">阅读约 3 分钟 · 2026-11-03</div>
+        <div class="acts">
+          <button class="act like" type="button" aria-pressed="false">👍 <span class="n">109</span></button>
+          <button class="act save" type="button" aria-pressed="false">🔖 收藏</button>
+          <button class="act copy" type="button">🔗 复制链接</button>
+        </div>
+      </article>
+    </div>
+
+    <div class="empty" id="emptyState">没有找到匹配的指南，试试更短的关键词，或切换主题筛选。</div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">FAQ</span>
+      <h2>关于抖音主播中心主播版的常见问题</h2>
+      <p>整理了主播在使用过程中问得最多的几个问题，点击即可展开查看。</p>
+    </div>
+    <details open>
+      <summary>抖音主播中心主播版和普通主播中心有什么区别？</summary>
+      <p>主播版更强调“开播全流程”的操作效率。它在开播前检查、开播中实时提示、下播后复盘报告这三个环节做了聚合，并提供开播日历与成长路径，让主播在手机上就能完成从准备到复盘的完整闭环。</p>
+    </details>
+    <details>
+      <summary>新人主播应该先看哪几项数据？</summary>
+      <p>建议优先关注三项：平均停留时长、互动密度和新观众占比。停留时长反映内容是否有吸引力，互动密度反映直播间氛围，新观众占比则说明流量是否持续有新血输入。在主播中心主播版的数据看板中，这三项都能在首屏直接看到。</p>
+    </details>
+    <details>
+      <summary>复盘报告里的流失节点标注准确吗？</summary>
+      <p>标注基于本场在线人数与停留曲线的变化趋势生成，用于提示主播重点关注哪些时间段。它更适合作为线索而非结论，建议结合当时的内容与被标记的高光片段一起对照判断。</p>
+    </details>
+    <details>
+      <summary>粉丝分组是怎么划分的？</summary>
+      <p>分组参考了观看频次、互动行为与停留时长等维度，将观众划分为核心粉丝、活跃粉丝与沉默粉丝。分组的目的是帮助主播安排不同的召回节奏，分组结果会随账号数据变化动态更新。</p>
+    </details>
+    <details>
+      <summary>开播前检查提示网络异常怎么办？</summary>
+      <p>先切换到更稳定的网络环境，再重新执行一次检测。若提示持续存在，可以降低画质预设并关闭后台占用带宽的应用，待主播中心主播版的检测结果恢复为正常后再开播。</p>
+    </details>
+    <details>
+      <summary>收益看板的数据什么时候更新？</summary>
+      <p>收益看板在每场直播结束后会生成初步统计，通常在一段时间内完成最终结算。日维度与周维度趋势会在结算后同步刷新，主播可以隔日回看以获得更完整的结果。</p>
+    </details>
+  </div>
+</section>
+
+<section id="comments" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Voices</span>
+      <h2>主播们的使用反馈</h2>
+      <p>来自不同垂类主播的真实使用感受，帮助新主播更快上手抖音主播中心主播版。</p>
+    </div>
+    <div class="comment-box">
+      <div class="comment">
+        <img class="avatar" src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=120&q=80" alt="美食垂类主播林晓的头像" loading="lazy" width="76" height="76">
+        <div>
+          <b>林晓 · 美食垂类</b> <span class="meta">· 使用 8 个月</span>
+          <p>以前下播就是结束，现在会习惯性打开复盘报告。按报告改了几次开场节奏，平均停留时长明显提上来，粉丝也愿意在固定时间等我开播。</p>
+        </div>
+      </div>
+      <div class="comment">
+        <img class="avatar" src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=120&q=80" alt="游戏主播陈屿的头像" loading="lazy" width="76" height="76">
+        <div>
+          <b>陈屿 · 游戏垂类</b> <span class="meta">· 使用 1 年</span>
+          <p>高光片段标记很实用，下播后直接回看哪几段互动最密集，剪成短视频素材也更省时间。开播日历让我的排期终于有章法了。</p>
+        </div>
+      </div>
+      <div class="comment">
+        <img class="avatar" src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=120&q=80" alt="美妆主播苏念的头像" loading="lazy" width="76" height="76">
+        <div>
+          <b>苏念 · 美妆垂类</b> <span class="meta">· 使用 5 个月</span>
+          <p>粉丝分组之后，我会在开播前给核心粉丝发一条提醒，到场率比之前高了不少。数据看板里的来源结构也帮我弄明白了用户到底从哪来。</p>
+        </div>
+      </div>
+      <div class="comment more-comments">
+        <img class="avatar" src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=120&q=80" alt="户外主播周琰的头像" loading="lazy" width="76" height="76">
+        <div>
+          <b>周琰 · 户外垂类</b> <span class="meta">· 使用 4 个月</span>
+          <p>户外环境网络不稳定，开播前检测帮我省了不少事。检测通过再开播，掉线的情况少了很多，观众体验也更连贯。</p>
+        </div>
+      </div>
+      <div class="comment more-comments">
+        <img class="avatar" src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=120&q=80" alt="知识分享主播何嘉的头像" loading="lazy" width="76" height="76">
+        <div>
+          <b>何嘉 · 知识分享</b> <span class="meta">· 使用 6 个月</span>
+          <p>选题灵感里的热度参考，让我的直播主题更贴近观众当下关心的事。连续七场对比之后，我确认了最适合自己的时段。</p>
+        </div>
+      </div>
+      <div style="text-align:center;padding-top:1rem">
+        <button class="btn btn-ghost" id="moreComments" style="color:var(--brand-dark);border-color:var(--line);background:#fff">展开更多反馈</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="subscribe">
+  <div class="wrap">
+    <div class="band">
+      <div>
+        <h2>把每一次开播，做成可积累的事</h2>
+        <p>订阅抖音主播中心主播版的版本动态与方法更新，第一时间获取新增能力说明、复盘模板与开播提醒设置建议。</p>
+      </div>
+      <form class="sub-form" id="subForm" novalidate>
+        <label for="subEmail" style="position:absolute;left:-9999px">邮箱地址</label>
+        <input id="subEmail" type="email" placeholder="输入常用邮箱" required>
+        <button class="btn btn-primary" type="submit">订阅更新</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>抖音主播中心主播版</h4>
+        <p style="font-size:.9rem;margin:.2rem 0 0;color:#9aa0b0">面向主播与直播运营团队的开播工作台，覆盖开播准备、实时运营与数据复盘全链路，帮助主播稳定提升直播间表现。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#overview">产品概览</a></li>
+          <li><a href="#features">核心能力</a></li>
+          <li><a href="#workflow">开播流程</a></li>
+          <li><a href="#library">运营指南</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>常用工具</h4>
+        <ul>
+          <li><a href="#library">复盘报告解读</a></li>
+          <li><a href="#library">粉丝分组运营</a></li>
+          <li><a href="#workflow">开播前检查清单</a></li>
+          <li><a href="#faq">常见问题解答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>支持与反馈</h4>
+        <ul>
+          <li><a href="#comments">主播使用反馈</a></li>
+          <li><a href="#subscribe">版本动态订阅</a></li>
+          <li><a href="#top">回到页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 抖音主播中心主播版 · 内容仅供参考</span>
+      <span>更新日期：2026-12-03</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="reportModal" role="dialog" aria-modal="true" aria-labelledby="reportTitle">
+  <div class="modal">
+    <h3 id="reportTitle">内容反馈</h3>
+    <p>如果这篇指南的内容与实际使用情况有出入，欢迎通过下方说明提交反馈，我们会尽快核实并更新相关内容。</p>
+    <p style="color:var(--muted);font-size:.88rem">反馈渠道：guide@douyin-zhubozhongxin.example</p>
+    <div class="close-row">
+      <button class="btn btn-primary" id="reportClose" type="button">我知道了</button>
+    </div>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "@id":"https://www.douyin-zhubozhongxin.example/#website",
+      "url":"https://www.douyin-zhubozhongxin.example/",
+      "name":"抖音主播中心主播版",
+      "description":"抖音主播中心主播版官方指南，详解开播准备、流量扶持、数据复盘与粉丝运营。",
+      "inLanguage":"zh-CN",
+      "publisher":{"@id":"https://www.douyin-zhubozhongxin.example/#org"}
+    },
+    {
+      "@type":"Organization",
+      "@id":"https://www.douyin-zhubozhongxin.example/#org",
+      "name":"抖音主播中心主播版",
+      "url":"https://www.douyin-zhubozhongxin.example/",
+      "slogan":"把开播、涨粉、复盘放进一个工作台"
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {
+          "@type":"Question",
+          "name":"抖音主播中心主播版和普通主播中心有什么区别？",
+          "acceptedAnswer":{"@type":"Answer","text":"主播版更强调开播全流程的操作效率，在开播前检查、开播中实时提示、下播后复盘报告三个环节做了聚合，并提供开播日历与成长路径。"}
+        },
+        {
+          "@type":"Question",
+          "name":"新人主播应该先看哪几项数据？",
+          "acceptedAnswer":{"@type":"Answer","text":"建议优先关注平均停留时长、互动密度和新观众占比三项数据。"}
+        },
+        {
+          "@type":"Question",
+          "name":"粉丝分组是怎么划分的？",
+          "acceptedAnswer":{"@type":"Answer","text":"分组参考观看频次、互动行为与停留时长等维度，将观众划分为核心粉丝、活跃粉丝与沉默粉丝，并动态更新。"}
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mobileNav = document.getElementById('mobileNav');
+  navToggle.addEventListener('click', function(){
+    var open = mobileNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕' : '☰';
+  });
+  mobileNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mobileNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰';
+    }
+  });
+
+  /* 当前导航高亮 */
+  var links = Array.prototype.slice.call(document.querySelectorAll('nav.main a'));
+  var sections = links.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  function highlight(){
+    var pos = window.scrollY + 120, idx = 0;
+    sections.forEach(function(s, i){ if(s && s.offsetTop <= pos) idx = i; });
+    links.forEach(function(a,i){ a.classList.toggle('active', i === idx); });
+  }
+  window.addEventListener('scroll', highlight, {passive:true});
+  highlight();
+
+  /* Toast */
+  var toast = document.getElementById('toast'), toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 1900);
+  }
+
+  /* 筛选 + 搜索 */
+  var grid = document.getElementById('articleGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.article-card'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('#chips .chip'));
+  var searchInput = document.getElementById('searchInput');
+  var countNote = document.getElementById('countNote');
+  var emptyState = document.getElementById('emptyState');
+  var currentTag = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(c){
+      var matchTag = (currentTag === 'all') || (c.dataset.tag === currentTag);
+      var matchText = !q || c.dataset.text.toLowerCase().indexOf(q) > -1 || c.textContent.toLowerCase().indexOf(q) > -1;
+      var ok = matchTag && matchText;
+      c.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    countNote.textContent = '共找到 ' + shown + ' 篇匹配指南';
+    emptyState.classList.toggle('show', shown === 0);
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      currentTag = chip.dataset.tag;
+      chips.forEach(function(c){ c.setAttribute('aria-pressed', c === chip ? 'true' : 'false'); });
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+  applyFilter();
+
+  /* 点赞、收藏、复制 */
+  grid.addEventListener('click', function(e){
+    var btn = e.target.closest('.act');
+    if(!btn) return;
+    if(btn.classList.contains('like')){
+      var n = btn.querySelector('.n');
+      var liked = btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      n.textContent = liked ? (parseInt(n.textContent,10) + 1) : (parseInt(n.textContent,10) - 1);
+      showToast(liked ? '已点赞这篇指南' : '已取消点赞');
+    }
+    if(btn.classList.contains('save')){
+      var saved = btn.classList.toggle('saved');
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      btn.textContent = saved ? '🔖 已收藏' : '🔖 收藏';
+      showToast(saved ? '已加入收藏夹' : '已取消收藏');
+    }
+    if(btn.classList.contains('copy')){
+      var card = btn.closest('.article-card');
+      var title = card ? card.querySelector('h3').textContent : '抖音主播中心主播版';
+      var url = location.origin + location.pathname + '#library';
+      var done = function(){
+        btn.classList.add('copied');
+        var old = btn.textContent;
+        btn.textContent = '✓ 已复制';
+        showToast('链接已复制：' + title.slice(0,12) + '…');
+        setTimeout(function(){ btn.classList.remove('copied'); btn.textContent = old; }, 1600);
+      };
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(done).catch(done);
+      } else {
+        var ta = document.createElement('textarea');
+        ta.value = url; document.body.appendChild(ta); ta.select();
+        try{ document.execCommand('copy'); }catch(err){}
+        document.body.removeChild(ta);
+        done();
+      }
+    }
+  });
+
+  /* 评论展开 */
+  var moreBtn = document.getElementById('moreComments');
+  var moreItems = Array.prototype.slice.call(document.querySelectorAll('.more-comments'));
+  moreBtn.addEventListener('click', function(){
+    var open = moreItems[0].classList.toggle('show');
+    moreItems.forEach(function(el){ el.classList.toggle('show', open); });
+    moreBtn.textContent = open ? '收起反馈' : '展开更多反馈';
+  });
+
+  /* 订阅提交 */
+  var subForm = document.getElementById('subForm');
+  var subEmail = document.getElementById('subEmail');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = subEmail.value.trim();
+    if(!v || v.indexOf('@') < 1 || v.indexOf('.') < 0){
+      showToast('请输入有效的邮箱地址');
+      subEmail.focus();
+      return;
+    }
+    showToast('订阅成功，版本动态将发送到 ' + v);
+    subEmail.value = '';
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 420);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 反馈弹窗（双击文末区域触发） */
+  var mask = document.getElementById('reportModal');
+  document.querySelector('.copyright').addEventListener('dblclick', function(){
+    mask.classList.add('show');
+  });
+  document.getElementById('reportClose').addEventListener('click', function(){
+    mask.classList.remove('show');
+    showToast('感谢你的反馈');
+  });
+  mask.addEventListener('click', function(e){
+    if(e.target === mask) mask.classList.remove('show');
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && mask.classList.contains('show')) mask.classList.remove('show');
+  });
+})();
+</script>
+</body>
+</html>
